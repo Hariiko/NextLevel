@@ -1,0 +1,58 @@
+/***************************************/
+
+:root {
+    --color-blanco:#ffffff;
+    --color-negro: #000000;
+  --text-Squanova: 'Squanova';
+
+}
+
+
+/****/
+@font-face {
+  font-family: 'Squanova';
+  src: url('../assets/fonts/A25-SQUANOVA.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/***/
+
+
+/***************************************/
+body {
+	background-image: url("../assets/img/fondo.avif");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	color: var(--color-blanco);
+}
+
+a, a:hover,
+.toggle-password, .toggle-password:hover, .toggle-password:focus,
+#toggle-contrasena:hover,#toggle-contrasena:focus,#toggle-contrasena {
+	color: var(--color-blanco);
+}
+
+.form-control {
+	color: var(--color-negro);
+}
+
+.h1NextLevel {
+  font-family: var(--text-Squanova);
+  font-size: 8.5rem;
+  line-height: 1;
+  text-align: center;
+  width: 100%;
+  display: block;
+}
+.login-title{
+    font-size: 2rem;
+}
+
+.menu-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}

@@ -1,0 +1,109 @@
+h2 {
+    color: var(--color-blanco);
+    font-size: 1.5rem;
+}
+
+.game-thumb {
+    width: 100px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.table-dark {
+    --bs-table-bg: rgba(0, 0, 0, 0.6);
+    --bs-table-striped-bg: rgba(255, 255, 255, 0.05);
+    --bs-table-hover-bg: rgba(255, 255, 255, 0.1);
+}
+
+.table-dark th {
+    background-color: rgba(0, 0, 0, 0.8);
+    white-space: nowrap;
+}
+
+.form-select {
+    color: var(--color-negro);
+}
+
+/* --- Buscador mejorado --- */
+#search-form .input-group-text {
+    font-size: 1rem;
+}
+
+#clear-btn {
+    font-size: 1.25rem;
+    line-height: 1;
+    padding: 0 0.65rem;
+    border-color: rgba(255, 255, 255, 0.25);
+    color: var(--color-blanco);
+}
+
+#suggestions {
+    z-index: 1050;
+    max-height: 320px;
+    overflow-y: auto;
+    border-radius: 0 0 0.5rem 0.5rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+    top: 100%;
+}
+
+#suggestions .list-group-item {
+    background-color: #1e1e2e;
+    color: var(--color-blanco);
+    border-color: rgba(255, 255, 255, 0.08);
+    cursor: pointer;
+    padding: 0.5rem 0.75rem;
+    transition: background-color 0.15s;
+}
+
+#suggestions .list-group-item:hover {
+    background-color: #2d2d44;
+}
+
+.suggestion-thumb {
+    width: 48px;
+    height: 28px;
+    object-fit: cover;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+.suggestion-thumb-placeholder {
+    width: 48px;
+    height: 28px;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    flex-shrink: 0;
+}
+
+/* Filtros activos */
+.filter-tag {
+    font-size: 0.8rem;
+    padding: 0.35em 0.65em;
+}
+
+.filter-tag .btn-close {
+    font-size: 0.5rem;
+}
+
+.page-link {
+    cursor: pointer;
+}
+
+#pagination .page-link:not(.bg-transparent) {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-color: rgba(255, 255, 255, 0.2);
+    color: var(--color-blanco);
+}
+
+#pagination .page-link:not(.bg-transparent):hover:not(:disabled) {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.badge.bg-warning {
+    font-size: 0.85rem;
+}
+
+.badge.bg-success {
+    font-size: 0.85rem;
+}
